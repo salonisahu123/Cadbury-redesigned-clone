@@ -12,7 +12,7 @@ const AnimationVideo = () => {
     playsInline
     className="absolute top-0 left-0 w-full h-screen object-cover"
   >
-    <source src="heartVideo.mp4" type="video/mp4" />
+    <source src="heartVideo.mp4" type="video3/mp4" />
   </video>
 
   {/* Dark Overlay to keep text readable */}

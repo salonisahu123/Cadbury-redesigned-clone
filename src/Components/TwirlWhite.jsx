@@ -22,7 +22,7 @@ const TwirlWhite = () => {
         />
         </div>
         <video muted autoPlay loop 
-        src="shortChoco.mp4"
+        src="video2.mp4"
         className=" h-[520px] object-cover w-[420px] drop-shadow-xl rounded-2xl" >
         </video> 
         
